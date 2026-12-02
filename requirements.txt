@@ -1,0 +1,16 @@
+
+
+apify-client
+exa-py
+python-dotenv
+pandas
+numpy
+yfinance
+requests
+pyyaml
+transformers
+torch
+joblib
+scikit-learn
+matplotlib
+

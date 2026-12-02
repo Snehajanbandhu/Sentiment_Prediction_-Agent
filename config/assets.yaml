@@ -1,0 +1,27 @@
+
+exchanges:
+  HKEX:
+    assets:
+      - ticker: "0700.HK"
+        name: "Tencent"
+      - ticker: "9988.HK"
+        name: "Alibaba"
+      - ticker: "1810.HK"
+        name: "Xiaomi"
+      - ticker: "3690.HK"
+        name: "Meituan"
+      - ticker: "9618.HK"
+        name: "JD.com"
+
+  KRX:
+    assets:
+      - ticker: "005930.KS"
+        name: "Samsung Electronics"
+      - ticker: "000660.KS"
+        name: "SK Hynix"
+      - ticker: "035420.KS"
+        name: "NAVER"
+      - ticker: "005380.KS"
+        name: "Hyundai Motor"
+      - ticker: "000270.KS"
+        name: "Kia"

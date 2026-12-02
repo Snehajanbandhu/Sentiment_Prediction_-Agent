@@ -1,0 +1,11 @@
+{
+    "model": "RandomForestRegressor",
+    "training_rows": 3865,
+    "testing_rows": 980,
+    "test_start_date": "2026-07-08 00:00:00",
+    "MAE": 0.026876682381528707,
+    "RMSE": 0.03942291903706012,
+    "R2": -0.13848300069645192,
+    "Baseline_MAE": 0.025443814907014996,
+    "Direction_Accuracy": 50.0
+}
